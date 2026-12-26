@@ -4,10 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nature's Signatures — Pure from Nature, Crafted with Care</title>
-<meta name="description" content="Natural dry fruits, spices, honey and devotional essentials sourced directly and delivered across India. Based in Hyderabad.">
-<link rel="stylesheet" href="css/style.css">
+<meta name="description" content="Fresh fruit and vegetables, dry fruits, spices, honey and devotional essentials from Nature's Signatures, Hyderabad.">
+<meta property="og:title" content="Nature's Signatures — Pure from Nature, Crafted with Care">
+<meta property="og:description" content="Fresh fruit and vegetables, dry fruits, spices, honey and devotional essentials from Nature's Signatures, Hyderabad.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.naturessignatures.com/images/share.jpg">
+<meta name="theme-color" content="#04216f">
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link rel="stylesheet" href="css/style.css?v=6">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="divider" viewBox="0 0 480 28"><g fill="none" stroke="currentColor" stroke-linecap="round">
     <path stroke-width="1.2" d="M240 14C215 4 190 4 165 14S115 24 90 14M240 14C265 4 290 4 315 14S365 24 390 14"/>
@@ -20,58 +27,67 @@
 </svg>
 <header class="site-header">
   <div class="wrap header-row">
-    <a class="wordmark" href="index.html">Nature's Signatures</a>
+    <a class="wordmark" href="index.html"><img src="images/logo.png" alt="" width="320" height="320">Nature's Signatures</a>
     <nav id="main-nav" class="main-nav" aria-label="Main navigation">
       <a href="index.html" class="active" aria-current="page">Home</a>
-      <a href="coming-soon.html?page=Shop">Shop</a>
-      <a href="coming-soon.html?page=Our%20Story">Our Story</a>
-      <a href="coming-soon.html?page=Contact">Contact</a>
+      <a href="shop.html">Shop</a>
+      <a href="our-story.html">Our Story</a>
+      <a href="contact.html" data-needs="contact" hidden>Contact</a>
     </nav>
     <div class="header-actions">
-      <a class="icon-btn" href="coming-soon.html?page=Cart" aria-label="Shopping cart"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg><span class="cart-count" data-cart-count>0</span></a>
+      <a class="icon-btn" href="list.html" aria-label="Your list" data-needs="list" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg><span class="cart-count" data-cart-count>0</span></a>
       <button class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
     </div>
   </div>
 </header>
 
-<main>
-  <!-- HERO -->
+<main id="main">
   <section class="hero">
-    <img src="images/hero.jpg" alt="Driftwood, moss and a natural wooden slab in soft light" fetchpriority="high">
+    <img src="images/hero.jpg" alt="" fetchpriority="high">
+    <div class="hero-inner">
+    <img class="hero-logo" src="images/logo-large.webp" alt="Nature's Signatures logo: The Treasure of Bliss" width="880" height="880">
     <div class="hero-text">
-      <span class="pill">Free shipping above ₹999</span>
+      <span class="pill">Launching soon</span>
       <h1>Pure from Nature. Crafted with Care.</h1>
-      <p>Natural dry fruits, spices, honey and devotional essentials — delivered across India</p>
-      <a class="btn" href="coming-soon.html?page=Shop">Shop Now</a>
+      <p>Fresh fruit and vegetables, dry fruits, spices, honey and devotional essentials for Indian homes</p>
+      <a class="btn" href="shop.html">See the Range</a>
+    </div>
     </div>
   </section>
 
-  <!-- CATEGORIES -->
   <section class="section"><div class="wrap">
-    <div class="section-head"><h2>Shop by Category</h2><p>From your kitchen to your puja room — everything natural, everything honest.</p><svg class="divider" viewBox="0 0 480 28" aria-hidden="true"><use href="#divider"/></svg></div>
+    <div class="section-head"><h2>Shop by Category</h2><p>From your kitchen to your puja room.</p><svg class="divider" viewBox="0 0 480 28" aria-hidden="true"><use href="#divider"/></svg></div>
     <div class="category-grid">
-      <a class="category category-wide" href="coming-soon.html?page=Shop">
-        <img src="images/category-dry-fruits.jpg" alt="Dry Fruits &amp; Nuts" width="906" height="906" loading="lazy">
-        <div class="category-text"><h3>Dry Fruits &amp; Nuts</h3><p>Almonds, cashews, raisins, dates and more</p><span>Explore →</span></div>
+      <a class="category" href="shop.html#fruits">
+        <img src="images/category-fruits.jpg" alt="" width="906" height="906" loading="lazy">
+        <div class="category-text"><h3>Fresh Fruits</h3><p>Seasonal fresh fruit</p><span>Explore →</span></div>
       </a>
-      <a class="category" href="coming-soon.html?page=Shop">
-        <img src="images/category-spices.jpg" alt="Spices" width="906" height="906" loading="lazy">
-        <div class="category-text"><h3>Spices</h3><p>Turmeric powder, whole turmeric and pure spices</p><span>Explore →</span></div>
+      <a class="category" href="shop.html#vegetables">
+        <img src="images/category-vegetables.jpg" alt="" width="906" height="906" loading="lazy">
+        <div class="category-text"><h3>Fresh Vegetables</h3><p>Seasonal fresh vegetables</p><span>Explore →</span></div>
       </a>
-      <a class="category" href="coming-soon.html?page=Shop">
-        <img src="images/category-honey.jpg" alt="Honey" width="906" height="906" loading="lazy">
-        <div class="category-text"><h3>Honey</h3><p>Raw honey and forest honey, unprocessed</p><span>Explore →</span></div>
+      <a class="category" href="shop.html#dry-fruits">
+        <img src="images/category-dry-fruits.jpg" alt="" width="906" height="906" loading="lazy">
+        <div class="category-text"><h3>Dry Fruits &amp; Nuts</h3><p>Almonds, cashews, raisins and dates</p><span>Explore →</span></div>
       </a>
-      <a class="category" href="coming-soon.html?page=Shop">
-        <img src="images/category-devotional.jpg" alt="Devotional &amp; Handmade" width="906" height="906" loading="lazy">
-        <div class="category-text"><h3>Devotional &amp; Handmade</h3><p>Handmade diyas, incense and puja essentials</p><span>Explore →</span></div><span class="tag tag-safety">Not for consumption</span>
+      <a class="category" href="shop.html#spices">
+        <img src="images/category-spices.jpg" alt="" width="906" height="906" loading="lazy">
+        <div class="category-text"><h3>Spices</h3><p>Turmeric powder and whole turmeric</p><span>Explore →</span></div>
       </a>
-      <a class="category" href="coming-soon.html?page=Shop">
-        <img src="images/category-camphor.jpg" alt="Camphor" width="906" height="906" loading="lazy">
-        <div class="category-text"><h3>Camphor</h3><p>Pure camphor tablets for daily rituals</p><span>Explore →</span></div><span class="tag tag-safety">Not for consumption</span>
+      <a class="category" href="shop.html#honey">
+        <img src="images/category-honey.jpg" alt="" width="906" height="906" loading="lazy">
+        <div class="category-text"><h3>Honey</h3><p>Raw honey and forest honey</p><span>Explore →</span></div>
       </a>
-      <a class="category category-wide" href="coming-soon.html?page=Shop">
-        <img src="images/category-gift-hampers.jpg" alt="Gift Hampers" width="906" height="906" loading="lazy">
+      <a class="category" href="shop.html#devotional">
+        <img src="images/category-devotional.jpg" alt="" width="906" height="906" loading="lazy">
+        <div class="category-text"><h3>Devotional &amp; Handmade</h3><p>Handmade diyas and incense sticks</p><span>Explore →</span></div><span class="tag tag-safety">Not for consumption</span>
+      </a>
+      <a class="category" href="shop.html#camphor">
+        <img src="images/category-camphor.svg" alt="" width="906" height="906" loading="lazy">
+        <div class="category-text"><h3>Camphor</h3><p>Camphor tablets for daily aarti</p><span>Explore →</span></div><span class="tag tag-safety">Not for consumption</span>
+      </a>
+      <a class="category" href="shop.html#gift-hampers">
+        <img src="images/category-gift-hampers.jpg" alt="" width="906" height="906" loading="lazy">
         <div class="category-text"><h3>Gift Hampers</h3><p>Festive and wedding gift boxes</p><span>Explore →</span></div>
       </a>
     </div>
@@ -79,102 +95,80 @@
 
   <div class="band"><svg class="divider" viewBox="0 0 480 28" aria-hidden="true"><use href="#divider"/></svg></div>
 
-  <!-- BESTSELLERS: sample products and prices -->
   <section class="section"><div class="wrap">
-    <div class="section-head"><h2>Our Bestsellers</h2><p>A few favourites — prices and products are placeholders until you update them.</p><svg class="divider" viewBox="0 0 480 28" aria-hidden="true"><use href="#divider"/></svg></div>
+    <div class="section-head"><h2>A Few Favourites</h2><p>A first look at what we are bringing to the shelf.</p><svg class="divider" viewBox="0 0 480 28" aria-hidden="true"><use href="#divider"/></svg></div>
     <div class="product-grid">
-      <article class="product">
-        <div class="product-img"><img src="images/product-almonds.jpg" alt="Natural Almonds (Placeholder)" width="906" height="906" loading="lazy"><span class="tag tag-placeholder">Placeholder</span></div>
-        <div class="product-body"><p class="size">250 g</p><h3>Natural Almonds (Placeholder)</h3>
-          <div class="product-buy"><span class="price">₹XXX</span><button class="btn-small" type="button" data-add="almonds" data-name="Natural Almonds">Add to Cart</button></div></div>
-      </article>
-      <article class="product">
-        <div class="product-img"><img src="images/product-honey.jpg" alt="Raw Forest Honey (Placeholder)" width="906" height="906" loading="lazy"><span class="tag tag-placeholder">Placeholder</span></div>
-        <div class="product-body"><p class="size">500 g</p><h3>Raw Forest Honey (Placeholder)</h3>
-          <div class="product-buy"><span class="price">₹XXX</span><button class="btn-small" type="button" data-add="honey" data-name="Raw Forest Honey">Add to Cart</button></div></div>
-      </article>
-      <article class="product">
-        <div class="product-img"><img src="images/product-turmeric.jpg" alt="Turmeric Powder (Placeholder)" width="906" height="906" loading="lazy"><span class="tag tag-placeholder">Placeholder</span></div>
-        <div class="product-body"><p class="size">250 g</p><h3>Turmeric Powder (Placeholder)</h3>
-          <div class="product-buy"><span class="price">₹XXX</span><button class="btn-small" type="button" data-add="turmeric" data-name="Turmeric Powder">Add to Cart</button></div></div>
-      </article>
-      <article class="product">
-        <div class="product-img"><img src="images/product-diyas.jpg" alt="Handmade Diyas Set (Placeholder)" width="906" height="906" loading="lazy"><span class="tag tag-safety">Not for consumption</span><span class="tag tag-placeholder">Placeholder</span></div>
-        <div class="product-body"><p class="size">Set of 6</p><h3>Handmade Diyas Set (Placeholder)</h3>
-          <div class="product-buy"><span class="price">₹XXX</span><button class="btn-small" type="button" data-add="diyas" data-name="Handmade Diyas Set">Add to Cart</button></div></div>
-      </article>
+      <a class="product" href="shop.html#dry-fruits">
+        <div class="product-img"><img src="images/product-almonds.jpg" alt="" width="906" height="906" loading="lazy"></div>
+        <div class="product-body"><p class="size">Dry Fruits &amp; Nuts</p><h3>Almonds</h3></div>
+      </a>
+      <a class="product" href="shop.html#honey">
+        <div class="product-img"><img src="images/product-honey.jpg" alt="" width="906" height="906" loading="lazy"></div>
+        <div class="product-body"><p class="size">Honey</p><h3>Forest Honey</h3></div>
+      </a>
+      <a class="product" href="shop.html#spices">
+        <div class="product-img"><img src="images/product-turmeric.jpg" alt="" width="906" height="906" loading="lazy"></div>
+        <div class="product-body"><p class="size">Spices</p><h3>Turmeric Powder</h3></div>
+      </a>
+      <a class="product" href="shop.html#devotional">
+        <div class="product-img"><img src="images/product-diyas.jpg" alt="" width="906" height="906" loading="lazy"><span class="tag tag-safety">Not for consumption</span></div>
+        <div class="product-body"><p class="size">Devotional &amp; Handmade</p><h3>Handmade Diyas</h3></div>
+      </a>
     </div>
-    <p class="center-link"><a class="btn-outline" href="coming-soon.html?page=Shop">View All Products</a></p>
+    <p class="center-link"><a class="btn-outline" href="shop.html">See the Full Range</a></p>
   </div></section>
 
-  <!-- WHY US -->
   <section class="section tint"><div class="wrap">
     <div class="section-head"><h2>Why Nature's Signatures?</h2><svg class="divider" viewBox="0 0 480 28" aria-hidden="true"><use href="#divider"/></svg></div>
     <div class="value-grid">
-      <div class="value"><svg viewBox="0 0 28 28" aria-hidden="true"><use href="#leaf"/></svg><div><h3>Sourced Directly</h3><p>We work directly with farmers and artisans — no middlemen, no compromises.</p></div></div>
-      <div class="value"><svg viewBox="0 0 28 28" aria-hidden="true"><use href="#leaf"/></svg><div><h3>No Artificial Additives</h3><p>Every product is free from artificial colours, flavours and preservatives.</p></div></div>
-      <div class="value"><svg viewBox="0 0 28 28" aria-hidden="true"><use href="#leaf"/></svg><div><h3>Hyderabad-Based</h3><p>A small, honest business rooted in Hyderabad, proud to serve families across India.</p></div></div>
-      <div class="value"><svg viewBox="0 0 28 28" aria-hidden="true"><use href="#leaf"/></svg><div><h3>Ships Across India</h3><p>Reliable delivery to your doorstep, wherever you are in India.</p></div></div>
+      <div class="value"><svg viewBox="0 0 28 28" aria-hidden="true"><use href="#leaf"/></svg><div><h3>Kitchen and puja room, together</h3><p>Fruit, vegetables, dry fruits, spices and honey alongside diyas, incense and camphor, in one place.</p></div></div>
+      <div class="value"><svg viewBox="0 0 28 28" aria-hidden="true"><use href="#leaf"/></svg><div><h3>Food kept clearly apart</h3><p>Camphor, incense and diyas are always marked “Not for consumption”.</p></div></div>
+      <div class="value"><svg viewBox="0 0 28 28" aria-hidden="true"><use href="#leaf"/></svg><div><h3>Plain, honest words</h3><p>We say “natural” when we mean natural, and “organic” only for certified products.</p></div></div>
+      <div class="value"><svg viewBox="0 0 28 28" aria-hidden="true"><use href="#leaf"/></svg><div><h3>From Hyderabad</h3><p>A Hyderabad business, built around the things Indian homes use every day.</p></div></div>
     </div>
   </div></section>
 
-  <!-- OUR STORY -->
   <section class="section"><div class="wrap story">
-    <div class="story-img"><img src="images/our-story.jpg" alt="A smiling woman choosing a packet from a shelf of spices" width="1210" height="805" loading="lazy">
+    <div class="story-img"><img src="images/product-turmeric.jpg" alt="Whole turmeric and a small bowl of turmeric powder on a wooden tray" width="906" height="906" loading="lazy">
       <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" aria-hidden="true"><path stroke-width="1.5" d="M10 70C10 70 10 10 70 10"/><path d="M20 70C20 70 20 20 70 20"/><path stroke-width=".7" d="M30 70C30 70 30 30 70 30"/></svg></div>
     <div><p class="eyebrow">WHO WE ARE</p><h2>Our Story</h2><svg class="divider" viewBox="0 0 480 28" aria-hidden="true"><use href="#divider"/></svg>
-      <p class="story-copy">Nature's Signatures began with a simple belief — that the best things come straight from the earth, handled with care and honesty. (Placeholder — replace with your own story.)</p>
-      <a class="text-link" href="coming-soon.html?page=Our%20Story">Read Our Full Story →</a></div>
+      <p class="story-copy">Nature's Signatures began with a simple belief: that the best things come straight from the earth, handled with care and honesty.</p>
+      <a class="text-link" href="our-story.html">Read Our Story →</a></div>
   </div></section>
 
-  <!-- GIFTING -->
   <section class="gifting">
-    <img src="images/gifting-banner.jpg" alt="A couple celebrating with a festive gift hamper" loading="lazy">
+    <img src="images/gifting-banner.jpg" alt="A couple opening a festive gift box together" loading="lazy">
     <div class="wrap"><p class="eyebrow">GIFTING</p><h2>Celebrate Every Occasion</h2>
-      <p>Thoughtfully curated gift hampers for weddings, festivals and every moment worth marking.</p>
-      <a class="btn" href="coming-soon.html?page=Shop">Explore Gift Hampers</a></div>
+      <p>Gift hampers for weddings, festivals and the moments worth marking.</p>
+      <a class="btn" href="shop.html#gift-hampers">See Gift Hampers</a></div>
   </section>
-
-  <!-- NEWSLETTER: preview only -->
-  <section class="newsletter tint"><div class="wrap"><svg class="divider" viewBox="0 0 480 28" aria-hidden="true"><use href="#divider"/></svg>
-    <h2>Stay in Season</h2><p>Get seasonal offers and new arrivals straight to your inbox.</p>
-    <form><input type="email" required placeholder="Your email address" aria-label="Email address"><button type="submit">Subscribe</button></form>
-    <p class="fineprint">Preview only — newsletter backend not yet connected.</p>
-  </div></section>
-
-  <!-- Remove this note before publishing -->
-  <p class="owner-note"><strong>Note for owner:</strong> Business details in the footer (address, phone, email, GSTIN, FSSAI) are placeholders — please update them in your site content.</p>
 </main>
+
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
-      <div class="footer-brand">
+      <div>
+        <img class="footer-logo" src="images/logo.png" alt="Nature's Signatures: The Treasure of Bliss" width="320" height="320" loading="lazy">
         <p class="footer-name">Nature's Signatures</p>
-        <p class="footer-about">Natural dry fruits, spices, honey and devotional essentials — sourced with care and delivered across India.</p>
-        <!-- PLACEHOLDER business details: replace before publishing -->
-        <div class="footer-details">
-        <p><span>Address:</span> Hyderabad, Telangana — 500001 (Placeholder)</p>
-        <p><span>Email:</span> hello@naturessignatures.com (Placeholder)</p>
-        <p><span>Phone:</span> +91 98765 43210 (Placeholder)</p>
-        <p><span>GSTIN:</span> 36XXXXX0000X1ZX (Placeholder)</p>
-        <p><span>FSSAI Licence:</span> 10000000000000 (Placeholder)</p>
-        </div>
+        <p class="footer-tag">The Treasure of Bliss</p>
+        <p class="footer-about">Fresh fruit and vegetables, dry fruits, spices, honey and devotional essentials. Based in Hyderabad, India.</p>
+        <div class="footer-details" data-business-details></div>
       </div>
-      <div><h3>Navigate</h3><ul>
-        <li><a href="coming-soon.html?page=Shop">Shop</a></li>
-        <li><a href="coming-soon.html?page=Our%20Story">Our Story</a></li>
-        <li><a href="coming-soon.html?page=Contact">Contact</a></li></ul></div>
-      <div><h3>Policies</h3><ul>
-        <li><a href="coming-soon.html?page=Shipping%20Policy">Shipping Policy</a></li>
-        <li><a href="coming-soon.html?page=Returns%20Policy">Returns Policy</a></li>
-        <li><a href="coming-soon.html?page=Privacy%20Policy">Privacy Policy</a></li>
-        <li><a href="coming-soon.html?page=Terms%20%26%20Conditions">Terms &amp; Conditions</a></li></ul></div>
+      <div><h3>Explore</h3><ul>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="our-story.html">Our Story</a></li>
+        <li data-needs="contact" hidden><a href="contact.html">Contact</a></li></ul></div>
+      <div><h3>Information</h3><ul>
+        <li><a href="privacy.html">Privacy</a></li></ul></div>
     </div>
     <svg class="footer-divider" viewBox="0 0 400 24" aria-hidden="true"><use href="#footer-divider"/></svg>
-    <div class="footer-bottom"><p>© 2026 Nature's Signatures. All rights reserved.</p><p>Made with care in Hyderabad, India.</p></div>
+    <div class="footer-bottom"><p>© 2026 Nature's Signatures. All rights reserved.</p><p>Hyderabad, India</p></div>
   </div>
 </footer>
+<a class="wa-float" data-whatsapp-link data-needs="whatsapp" hidden target="_blank" rel="noopener">Chat on WhatsApp</a>
 <div class="toast" role="status" aria-live="polite"></div>
-<script src="js/main.js"></script>
+<script src="js/config.js?v=6"></script>
+<script src="js/products.js?v=6"></script>
+<script src="js/main.js?v=6"></script>
 </body>
 </html>
